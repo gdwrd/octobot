@@ -1,0 +1,400 @@
+2025-11-01 12:38:33 INFO   OctoBot Launcher     cli.py:313      Version : 2.0.14
+2025-11-01 12:38:33 INFO   OctoBot Launcher     cli.py:99       Running self-hosted OctoBot on Linux:6.8.0-86-generic:x86_64 with binary [Python 3.10.12]
+2025-11-01 12:38:33 DEBUG  sentry_tracker       logging_util.py:183      Error tracker disabled
+2025-11-01 12:38:33 INFO   OctoBot Launcher     cli.py:116      Loading config files...
+2025-11-01 12:38:33 INFO   Configuration        logging_util.py:192      Using Signal Trading profile.
+2025-11-01 12:38:33 INFO   OctoBot Launcher     cli.py:85       Disclaimer accepted by user.
+2025-11-01 12:38:33 DEBUG  IdentifiersProvider  logging_util.py:183      Using Production Community environment.
+2025-11-01 12:38:33 INFO   CommunityAuthentication logging_util.py:192      Signed in as d05cfea@gmail.com
+2025-11-01 12:38:33 DEBUG  CommunityAuthentication logging_util.py:183      Fetched supports data.
+2025-11-01 12:38:34 INFO   telethon.crypto.aes  aes.py:23       libssl detected, it will be used for encryption
+2025-11-01 12:38:34 DEBUG  Commands             logging_util.py:183      OctoBot tentacles are up to date.
+2025-11-01 12:38:34 DEBUG  OctoBotChannel       logging_util.py:183      Consumer started for subject: * action: * [OctoBotChannelConsumer with callback: octobot_channel_callback]
+2025-11-01 12:38:34 DEBUG  OctoBotChannel       logging_util.py:183      Consumer started for subject: * action: ['exchange'] [OctoBotChannelConsumer with callback: octobot_channel_callback]
+2025-11-01 12:38:34 DEBUG  OctoBotChannel       logging_util.py:183      Consumer started for subject: * action: ['evaluator'] [OctoBotChannelConsumer with callback: octobot_channel_callback]
+2025-11-01 12:38:34 DEBUG  OctoBotChannel       logging_util.py:183      Consumer started for subject: * action: ['interface', 'notification', 'service_feed', 'start_service_feed', 'exchange_registration'] [OctoBotChannelConsumer with callback: octobot_channel_callback]
+2025-11-01 12:38:34 INFO   OctoBot              logging_util.py:192      Starting OctoBot with simulated trader on binance[spot] trading BTC/USDT, ETH/USDT, ETH/BTC with SignalTradingMode and using bot_id: d0e56f19-0e5e-4416-95d1-44c436096938
+2025-11-01 12:38:34 DEBUG  CommunityAuthentication logging_util.py:183      Refreshing user session
+2025-11-01 12:38:35 DEBUG  OctoBotChannel       logging_util.py:183      Consumer started for subject: ['notification', 'error'] action: * [OctoBotChannelConsumer with callback: octobot_channel_callback]
+2025-11-01 12:38:35 DEBUG  EvaluatorProducer    logging_util.py:183      Pausing...
+2025-11-01 12:38:35 DEBUG  MatrixChannel        logging_util.py:183      Consumer started for : [matrix_id=*, cryptocurrency=*, symbol=*, time_frame=*, evaluator_name=*, exchange_name=*, evaluator_type=*]
+2025-11-01 12:38:35 DEBUG  ExchangeProducer     logging_util.py:183      Pausing...
+2025-11-01 12:38:35 DEBUG  ServiceFeedProducer  logging_util.py:183      Pausing...
+2025-11-01 12:38:35 DEBUG  InterfaceProducer    logging_util.py:183      Pausing...
+2025-11-01 12:38:35 DEBUG  SystemResourcesWatcher logging_util.py:183      Starting system resources watcher
+2025-11-01 12:38:35 DEBUG  ProfileSynchronizer  logging_util.py:183      Profile synch loop disabled
+2025-11-01 12:38:35 INFO   CCXTConnector[binance] logging_util.py:192      Creating unauthenticated binance SPOT exchange with ccxt in version 4.5.8
+2025-11-01 12:38:35 INFO   CCXTConnector[binance] logging_util.py:192      Loading binance spot exchange markets
+2025-11-01 12:38:35 INFO   WebService           logging_util.py:192      Interface successfully initialized and accessible at: http://172.23.0.2:5001.
+2025-11-01 12:38:35 DEBUG  NotificationChannelProducer logging_util.py:183      Pausing...
+2025-11-01 12:38:35 DEBUG  NotificationChannelProducer logging_util.py:183      Resuming...
+2025-11-01 12:38:35 DEBUG  WebNotifier          logging_util.py:183      Registered as notification consumer
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = service_feed || DATA = {'instance': <tentacles.Services.Services_feeds.reddit_service_feed.reddit_feed.RedditServiceFeed object at 0x7bfb1c036aa0>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = service_feed || DATA = {'instance': <tentacles.Services.Services_feeds.telegram_api_service_feed.telegram_api_feed.TelegramApiServiceFeed object at 0x7bfb1c036ec0>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = service_feed || DATA = {'instance': <tentacles.Services.Services_feeds.google_service_feed.google_feed.GoogleServiceFeed object at 0x7bfb1c037040>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = service_feed || DATA = {'instance': <tentacles.Services.Services_feeds.trading_view_service_feed.trading_view_feed.TradingViewServiceFeed object at 0x7bfb1c0371c0>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = service_feed || DATA = {'instance': <tentacles.Services.Services_feeds.telegram_service_feed.telegram_feed.TelegramServiceFeed object at 0x7bfb1c037340>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = interface || DATA = {'instance': <tentacles.Services.Interfaces.web_interface.web.WebInterface object at 0x7bfb1c0357e0>} 
+2025-11-01 12:38:35 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = notification || DATA = {'instance': <tentacles.Services.Notifiers.web_notifier.web.WebNotifier object at 0x7bfb1c035960>} 
+2025-11-01 12:38:35 DEBUG  WebNotifier          logging_util.py:183      Publishing notification: [Notification] title: , text: OctoBot 2.0.14 is starting ..., level: NotificationLevel.INFO, markdown_format: ITALIC, category: global-info, linked_notification: None
+2025-11-01 12:38:35 DEBUG  CommunityAuthentication logging_util.py:183      Fetched supports data.
+2025-11-01 12:38:35 DEBUG  CommunityAuthentication logging_util.py:183      Fetching extension package details
+2025-11-01 12:38:35 INFO   CommunityAuthentication logging_util.py:192      No selected bot. Please select a bot to enable your community features.
+2025-11-01 12:38:36 DEBUG  CommunityAuthentication logging_util.py:183      Fetched extension package details
+2025-11-01 12:38:36 DEBUG  CommunityAuthentication logging_util.py:183      Account extension packages: None
+2025-11-01 12:38:37 DEBUG  SystemResourcesWatcher logging_util.py:183      Used system resources: 9.0% CPU, 3.052 GB in RAM (26.2% of total including 0.263548928 GB from this process). 
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for . Untriggered children: ['binance']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for . Untriggered children: ['binance']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades', 'candles']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades', 'candles']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h', '30m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['4h', '1h', '30m', '1m']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades', 'candles', 'price']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['balance', 'profitability', 'orders', 'trades', 'candles', 'price']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is handling trades
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling l1_book
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling l2_book
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling l3_book
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling book_delta
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling book_ticker
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling open_interest
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling mini_ticker
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is handling ticker
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling funding
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling mark_price
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling volume
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling liquidations
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling futures_index
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is handling candle
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is handling kline
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling position
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling portfolio
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling trade
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling orders
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling create_order
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling cancel_order
+2025-11-01 12:38:37 DEBUG  WebSocket - DefaultWebSocketExchange logging_util.py:183      binance's websocket is not handling ledger
+2025-11-01 12:38:37 INFO   WebSocket - binance  logging_util.py:192      Creating unauthenticated binance SPOT exchange with ccxt in version 4.5.8
+2025-11-01 12:38:37 INFO   ExchangeManager      logging_util.py:192      DefaultWebSocketExchange connecting to Binance
+2025-11-01 12:38:37 INFO   WebSocket - binance  logging_util.py:192      Loading binance websocket exchange markets
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance OHLCV channel is updated by websocket feed
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance OrderBook channel is updated by OrderBookUpdater
+2025-11-01 12:38:37 DEBUG  OrderBookUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance RecentTrade channel is updated by websocket feed
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Ticker channel is updated by websocket feed
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Ticker channel is updated by TickerUpdater
+2025-11-01 12:38:37 DEBUG  TickerUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Kline channel is updated by websocket feed
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance MarkPrice channel is updated by MarkPriceUpdater
+2025-11-01 12:38:37 DEBUG  MarkPriceUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Funding channel is updated by FundingUpdater
+2025-11-01 12:38:37 DEBUG  FundingUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Orders channel is updated by OrdersUpdaterSimulator
+2025-11-01 12:38:37 DEBUG  OrdersUpdaterSimulator[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance BalanceProfitability channel is updated by BalanceProfitabilityUpdater
+2025-11-01 12:38:37 DEBUG  BalanceProfitabilityUpdater logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ExchangeManager      logging_util.py:183      binance Positions channel is updated by PositionsUpdaterSimulator
+2025-11-01 12:38:37 DEBUG  PositionsUpdaterSimulator[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  TradesChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: wrapper
+2025-11-01 12:38:37 DEBUG  OrdersChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: _live_callback
+2025-11-01 12:38:37 DEBUG  OrdersUpdaterSimulator[binance] logging_util.py:183      Resuming...
+2025-11-01 12:38:37 DEBUG  SpotPortfolio[binance] logging_util.py:183      Portfolio updated | Current Portfolio : {'BTC': {'available': 10.0, 'total': 10.0}, 'USDT': {'available': 1000.0, 'total': 1000.0}}
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|balance
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['profitability', 'orders', 'trades', 'candles', 'price']
+2025-11-01 12:38:37 DEBUG  PortfolioManager     logging_util.py:183      Current Portfolio : {'BTC': SpotAsset: BTC | Available: 10.0 | Total: 10.0, 'USDT': SpotAsset: USDT | Available: 1000.0 | Total: 1000.0}
+2025-11-01 12:38:37 DEBUG  TradesManager        logging_util.py:183      Loading 0 binance historical trades ...
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|trades|BTC/USDT
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|trades|ETH/BTC
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|trades. Untriggered children: ['ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|trades|ETH/USDT
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|trades
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['profitability', 'orders', 'candles', 'price']
+2025-11-01 12:38:37 DEBUG  TraderSimulator[binance] logging_util.py:183      Enabled on binance
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  SignalTradingMode    logging_util.py:183      Using config: {'close_to_current_price_difference': 0.02, 'required_strategies': ['MoveSignalsStrategyEvaluator'], 'use_maximum_size_orders': False, 'use_prices_close_to_current_price': False, 'use_stop_orders': True, 'target_profits_mode': False, 'target_profits_mode_take_profit': 5, 'target_profits_mode_stop_loss': 2.5, 'target_profits_mode_enable_position_increase': False, 'buy_with_maximum_size_orders': False, 'sell_with_maximum_size_orders': False, 'buy_order_amount': '', 'sell_order_amount': '', 'disable_sell_orders': False, 'disable_buy_orders': False, 'max_currency_percent': 100}
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ModeChannel[binance] logging_util.py:183      Consumer started for : [trading_mode_name=SignalTradingMode, state=*, cryptocurrency=*, symbol=BTC/USDT, time_frame=*]
+2025-11-01 12:38:37 DEBUG  TradingModeFactory[binance] logging_util.py:183      SignalTradingMode started for [cryptocurrency=*, symbol=BTC/USDT, time_frame=*]
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  SignalTradingMode    logging_util.py:183      Using config: {'close_to_current_price_difference': 0.02, 'required_strategies': ['MoveSignalsStrategyEvaluator'], 'use_maximum_size_orders': False, 'use_prices_close_to_current_price': False, 'use_stop_orders': True, 'target_profits_mode': False, 'target_profits_mode_take_profit': 5, 'target_profits_mode_stop_loss': 2.5, 'target_profits_mode_enable_position_increase': False, 'buy_with_maximum_size_orders': False, 'sell_with_maximum_size_orders': False, 'buy_order_amount': '', 'sell_order_amount': '', 'disable_sell_orders': False, 'disable_buy_orders': False, 'max_currency_percent': 100}
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ModeChannel[binance] logging_util.py:183      Consumer started for : [trading_mode_name=SignalTradingMode, state=*, cryptocurrency=*, symbol=ETH/BTC, time_frame=*]
+2025-11-01 12:38:37 DEBUG  TradingModeFactory[binance] logging_util.py:183      SignalTradingMode started for [cryptocurrency=*, symbol=ETH/BTC, time_frame=*]
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  SignalTradingMode    logging_util.py:183      Using config: {'close_to_current_price_difference': 0.02, 'required_strategies': ['MoveSignalsStrategyEvaluator'], 'use_maximum_size_orders': False, 'use_prices_close_to_current_price': False, 'use_stop_orders': True, 'target_profits_mode': False, 'target_profits_mode_take_profit': 5, 'target_profits_mode_stop_loss': 2.5, 'target_profits_mode_enable_position_increase': False, 'buy_with_maximum_size_orders': False, 'sell_with_maximum_size_orders': False, 'buy_order_amount': '', 'sell_order_amount': '', 'disable_sell_orders': False, 'disable_buy_orders': False, 'max_currency_percent': 100}
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  ModeChannel[binance] logging_util.py:183      Consumer started for : [trading_mode_name=SignalTradingMode, state=*, cryptocurrency=*, symbol=ETH/USDT, time_frame=*]
+2025-11-01 12:38:37 DEBUG  TradingModeFactory[binance] logging_util.py:183      SignalTradingMode started for [cryptocurrency=*, symbol=ETH/USDT, time_frame=*]
+2025-11-01 12:38:37 DEBUG  OrderBookUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  TickerUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  MarkPriceUpdater[binance] logging_util.py:183      Pausing...
+2025-11-01 12:38:37 DEBUG  FundingUpdater[binance] logging_util.py:183      Ignoring updater start as funding can be found in different sources
+2025-11-01 12:38:37 DEBUG  RecentTradeChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: ignore_recent_trades_update
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|orders|BTC/USDT
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|orders|ETH/BTC
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|orders. Untriggered children: ['ETH/USDT']
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|orders|ETH/USDT
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|orders
+2025-11-01 12:38:37 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['profitability', 'candles', 'price']
+2025-11-01 12:38:37 DEBUG  BalanceChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: handle_balance_update
+2025-11-01 12:38:37 DEBUG  MarkPriceChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: handle_mark_price_update
+2025-11-01 12:38:37 DEBUG  MarkPriceUpdater[binance] logging_util.py:183      Resuming...
+2025-11-01 12:38:37 DEBUG  MatrixChannel        logging_util.py:183      Consumer started for : [matrix_id=d724dc4b-adc3-40f4-a3a1-ef6604a68b70, cryptocurrency=*, symbol=BTC/USDT, time_frame=*, evaluator_name=*, exchange_name=binance, evaluator_type=STRATEGIES]
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 1/2: Now waiting for orders (for ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']) full initialisation.
+2025-11-01 12:38:37 DEBUG  MatrixChannel        logging_util.py:183      Consumer started for : [matrix_id=d724dc4b-adc3-40f4-a3a1-ef6604a68b70, cryptocurrency=*, symbol=ETH/BTC, time_frame=*, evaluator_name=*, exchange_name=binance, evaluator_type=STRATEGIES]
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 1/2: Now waiting for orders (for ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']) full initialisation.
+2025-11-01 12:38:37 DEBUG  MatrixChannel        logging_util.py:183      Consumer started for : [matrix_id=d724dc4b-adc3-40f4-a3a1-ef6604a68b70, cryptocurrency=*, symbol=ETH/USDT, time_frame=*, evaluator_name=*, exchange_name=binance, evaluator_type=STRATEGIES]
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 1/2: Now waiting for orders (for ['BTC/USDT', 'ETH/BTC', 'ETH/USDT']) full initialisation.
+2025-11-01 12:38:37 DEBUG  ExchangeProducer     logging_util.py:183      Exchange(s) created
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: ohlcv_callback
+2025-11-01 12:38:37 DEBUG  BalanceChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: balance_callback
+2025-11-01 12:38:37 DEBUG  TradesChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: trades_callback
+2025-11-01 12:38:37 DEBUG  LiquidationsChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: liquidations_callback
+2025-11-01 12:38:37 DEBUG  PositionsChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: positions_callback
+2025-11-01 12:38:37 DEBUG  PositionsUpdaterSimulator[binance] logging_util.py:183      Resuming...
+2025-11-01 12:38:37 DEBUG  OrdersChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: orders_callback
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = exchange || DATA = {'exchange_id': 'ea9a91a5-9a43-48f9-b51b-579c83d6eaf4'} 
+2025-11-01 12:38:37 DEBUG  RecentTradeChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: handle_recent_trades_update
+2025-11-01 12:38:37 DEBUG  TickerChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: handle_ticker_update
+2025-11-01 12:38:37 DEBUG  TickerUpdater[binance] logging_util.py:183      Resuming...
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  BBMomentumEvaluator  logging_util.py:183      Using config: {'period_length': 20}
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  KlingerOscillatorMomentumEvaluator logging_util.py:183      Using config: {'ema_signal_period': 13, 'long_period': 55, 'short_period': 35}
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Using config: {'time_frame': '1m', 'price_difference_threshold_percent': 1, 'volume_difference_threshold_percent': 400}
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Using config: {'time_frame': '1m', 'price_difference_threshold_percent': 1, 'volume_difference_threshold_percent': 400}
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Using config: {'time_frame': '1m', 'price_difference_threshold_percent': 1, 'volume_difference_threshold_percent': 400}
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  MoveSignalsStrategyEvaluator logging_util.py:183      Using config: {'required_time_frames': ['30m', '1h', '4h'], 'required_evaluators': ['InstantFluctuationsEvaluator', 'KlingerOscillatorMomentumEvaluator', 'BBMomentumEvaluator'], 'default_config': ['KlingerOscillatorMomentumEvaluator', 'BBMomentumEvaluator']}
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: evaluator_ohlcv_callback
+2025-11-01 12:38:37 DEBUG  BBMomentumEvaluator  logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: evaluator_ohlcv_callback
+2025-11-01 12:38:37 DEBUG  KlingerOscillatorMomentumEvaluator logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol BTC/USDT: ExchangeChannelConsumer with callback: ohlcv_callback
+2025-11-01 12:38:37 DEBUG  KlineChannel[binance] logging_util.py:183      Consumer started for symbol BTC/USDT: ExchangeChannelConsumer with callback: kline_callback
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol ETH/BTC: ExchangeChannelConsumer with callback: ohlcv_callback
+2025-11-01 12:38:37 DEBUG  KlineChannel[binance] logging_util.py:183      Consumer started for symbol ETH/BTC: ExchangeChannelConsumer with callback: kline_callback
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol ETH/USDT: ExchangeChannelConsumer with callback: ohlcv_callback
+2025-11-01 12:38:37 DEBUG  KlineChannel[binance] logging_util.py:183      Consumer started for symbol ETH/USDT: ExchangeChannelConsumer with callback: kline_callback
+2025-11-01 12:38:37 DEBUG  InstantFluctuationsEvaluator logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  MatrixChannel        logging_util.py:183      Consumer started for : [matrix_id=*, cryptocurrency=*, symbol=*, time_frame=*, evaluator_name=*, exchange_name=binance, evaluator_type=*]
+2025-11-01 12:38:37 DEBUG  MoveSignalsStrategyEvaluator logging_util.py:183      Evaluator started
+2025-11-01 12:38:37 DEBUG  TradesChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: _web_trades_callback
+2025-11-01 12:38:37 DEBUG  OrdersChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: _web_orders_callback
+2025-11-01 12:38:37 DEBUG  OHLCVChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: _web_ohlcv_empty_callback
+2025-11-01 12:38:37 DEBUG  OrdersChannel[binance] logging_util.py:183      Consumer started for symbol *: ExchangeChannelConsumer with callback: _order_notification_callback
+2025-11-01 12:38:37 DEBUG  TickerUpdater[binance] logging_util.py:183      Ticker update loop disabled: update is managed by websocket. Updater remains available for forced updates.
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = evaluator || DATA = {'matrix_id': 'd724dc4b-adc3-40f4-a3a1-ef6604a68b70'} 
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 2/2: Now waiting for ['balance'] full initialisation.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode requirements init complete: orders initialisation completed.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Ready to trade on binance, symbol: BTC/USDT
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 2/2: Now waiting for ['balance'] full initialisation.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode requirements init complete: orders initialisation completed.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Ready to trade on binance, symbol: ETH/BTC
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode [binance] start complete. 2/2: Now waiting for ['balance'] full initialisation.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Trading mode requirements init complete: orders initialisation completed.
+2025-11-01 12:38:37 DEBUG  SignalTradingModeProducer logging_util.py:183      Ready to trade on binance, symbol: ETH/USDT
+2025-11-01 12:38:37 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:37 DEBUG  Automation           logging_util.py:183      No automation to start
+2025-11-01 12:38:37 INFO   ServiceFactory       logging_util.py:192      RedditService can't be initialized: Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/reddit for more details.
+2025-11-01 12:38:37 DEBUG  RedditServiceFeed    logging_util.py:183      Impossible to start RedditServiceFeed: required service RedditService is not available (Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/reddit for more details.).
+2025-11-01 12:38:37 DEBUG  OctoBotChannelServiceConsumer logging_util.py:183      Impossible to start RedditServiceFeed: missing service(s) configuration.
+2025-11-01 12:38:37 INFO   ServiceFactory       logging_util.py:192      TelegramApiService can't be initialized: Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/telegram/telegram-api for more details.
+2025-11-01 12:38:37 DEBUG  TelegramApiServiceFeed logging_util.py:183      Impossible to start TelegramApiServiceFeed: required service TelegramApiService is not available (Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/telegram/telegram-api for more details.).
+2025-11-01 12:38:37 DEBUG  OctoBotChannelServiceConsumer logging_util.py:183      Impossible to start TelegramApiServiceFeed: missing service(s) configuration.
+2025-11-01 12:38:37 INFO   GoogleServiceFeed    logging_util.py:192      Initializing feed reception ...
+2025-11-01 12:38:37 INFO   GoogleServiceFeed    logging_util.py:192      Nothing to monitor, feed is closing.
+2025-11-01 12:38:37 INFO   ServiceFactory       logging_util.py:192      WebHookService can't be initialized: Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/tradingview/using-a-webhook for more details.
+2025-11-01 12:38:37 DEBUG  TradingViewServiceFeed logging_util.py:183      Impossible to start TradingViewServiceFeed: required service WebHookService is not available (Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/tradingview/using-a-webhook for more details.).
+2025-11-01 12:38:37 DEBUG  OctoBotChannelServiceConsumer logging_util.py:183      Impossible to start TradingViewServiceFeed: missing service(s) configuration.
+2025-11-01 12:38:37 INFO   ServiceFactory       logging_util.py:192      TelegramService can't be initialized: Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/telegram for more details.
+2025-11-01 12:38:37 DEBUG  TelegramServiceFeed  logging_util.py:183      Impossible to start TelegramServiceFeed: required service TelegramService is not available (Invalid configuration, visit https://www.octobot.cloud/en/guides/octobot-interfaces/telegram for more details.).
+2025-11-01 12:38:37 DEBUG  OctoBotChannelServiceConsumer logging_util.py:183      Impossible to start TelegramServiceFeed: missing service(s) configuration.
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = start_service_feed || DATA = {'successful_operation': False} 
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = start_service_feed || DATA = {'successful_operation': False} 
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = start_service_feed || DATA = {'successful_operation': True} 
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = start_service_feed || DATA = {'successful_operation': False} 
+2025-11-01 12:38:37 DEBUG  OctoBot Channel      logging_util.py:183      OCTOBOT_CHANNEL : SUBJECT = notification || ACTION = start_service_feed || DATA = {'successful_operation': False} 
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/USDT|4h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['1h', '30m', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/USDT on TimeFrames.FOUR_HOURS
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|price|ETH/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['BTC/USDT', 'ETH/BTC']
+2025-11-01 12:38:38 DEBUG  ValueConverter[binance] logging_util.py:183      Initialized last price for ETH/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|BTC/USDT|1h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '30m', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for BTC/USDT on TimeFrames.ONE_HOUR
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|price|BTC/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|price. Untriggered children: ['ETH/BTC']
+2025-11-01 12:38:38 DEBUG  ValueConverter[binance] logging_util.py:183      Initialized last price for BTC/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/BTC|1h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '30m', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/BTC on TimeFrames.ONE_HOUR
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|price|ETH/BTC
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|price
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['profitability', 'candles']
+2025-11-01 12:38:38 DEBUG  ValueConverter[binance] logging_util.py:183      Initialized last price for ETH/BTC
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/USDT|1h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['30m', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/USDT on TimeFrames.ONE_HOUR
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|BTC/USDT|30m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for BTC/USDT on TimeFrames.THIRTY_MINUTES
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/BTC|30m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['4h', '1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/BTC on TimeFrames.THIRTY_MINUTES
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|BTC/USDT|1m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|BTC/USDT. Untriggered children: ['4h']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for BTC/USDT on TimeFrames.ONE_MINUTE
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/USDT|1m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/USDT. Untriggered children: ['30m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/USDT on TimeFrames.ONE_MINUTE
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|BTC/USDT|4h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|BTC/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['ETH/BTC', 'ETH/USDT']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for BTC/USDT on TimeFrames.FOUR_HOURS
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/BTC|4h
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles|ETH/BTC. Untriggered children: ['1m']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/BTC on TimeFrames.FOUR_HOURS
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/USDT|30m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/USDT
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance|candles. Untriggered children: ['ETH/BTC']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/USDT on TimeFrames.THIRTY_MINUTES
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/BTC|1m
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles|ETH/BTC
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|candles
+2025-11-01 12:38:38 DEBUG  EventTreeNode        logging_util.py:183      Waiting children trigger for binance. Untriggered children: ['profitability']
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history loaded for ETH/BTC on TimeFrames.ONE_MINUTE
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Pushing completed initialization candles
+2025-11-01 12:38:38 DEBUG  OHLCVUpdater[binance] logging_util.py:183      Candle history initial fetch completed
+2025-11-01 12:38:38 DEBUG  DocumentDatabase with adaptor: TinyDBAdaptor [user/data/live/live_1/run_data.json] logging_util.py:183      flushing database
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TIME FRAME = 4h || CANDLE = [1761984000, 110071.4, 110270.9, 109854.72, 110137.59, 1127.98746]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TIME FRAME = 4h || CANDLE = [1761984000, 0.03507, 0.03526, 0.03505, 0.03521, 1113.029]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TIME FRAME = 4h || CANDLE = [1761984000, 3860.84, 3882.94, 3860.73, 3877.79, 25844.5104]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TIME FRAME = 1h || CANDLE = [1761994800, 110147.83, 110238.78, 110000.01, 110137.59, 193.43473]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TIME FRAME = 1h || CANDLE = [1761994800, 0.0352, 0.03522, 0.03517, 0.03521, 130.8944]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TIME FRAME = 1h || CANDLE = [1761994800, 3876.8, 3881.29, 3868.83, 3877.79, 5225.8191]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TIME FRAME = 30m || CANDLE = [1761998400, 110137.59, 110200.0, 110000.01, 110078.89, 168.42333]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TIME FRAME = 30m || CANDLE = [1761998400, 0.03521, 0.03524, 0.03519, 0.03523, 65.6917]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TIME FRAME = 30m || CANDLE = [1761998400, 3877.79, 3881.0, 3875.82, 3878.12, 2599.7679]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TIME FRAME = 1m || CANDLE = [1762000620, 110101.37, 110120.58, 110101.37, 110120.58, 2.65991]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TIME FRAME = 1m || CANDLE = [1762000620, 0.03522, 0.03522, 0.03522, 0.03522, 0.1603]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TIME FRAME = 1m || CANDLE = [1762000620, 3878.53, 3879.66, 3878.52, 3878.89, 33.4129]
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 4h || NOTE = 2.2438345448078838e-05 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 4h || NOTE = 1.137219422694028e-05 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 4h || NOTE = 6.6143297356486954e-06 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 1h || NOTE = 0.20308047107100688 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 1h || NOTE = 0.1196228237412116 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 1h || NOTE = 0.3496185173972069 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 30m || NOTE = -0.01888937870609726 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 30m || NOTE = 0.512626474630035 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = BBMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 30m || NOTE = 0.3907163307527013 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 4h || NOTE = 1 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 4h || NOTE = -0.06893686654703812 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 4h || NOTE = 0.32026049005593 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 1h || NOTE = -0.17038092760654075 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 1h || NOTE = 0.06965054271580874 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 1h || NOTE = -0.17892047828968274 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = 30m || NOTE = -0.10548450542256346 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = 30m || NOTE = 0.06557694462527569 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = KlingerOscillatorMomentumEvaluator || EVALUATOR_TYPE = TA || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = 30m || NOTE = -0.07765824776038299 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = None || NOTE = 1.3463007268847303e-05 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = None || NOTE = 0.0 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = None || NOTE = 1.2709850895182167e-06 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = None || NOTE = 1.3463007268847303e-05 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = None || NOTE = 0.0 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = None || NOTE = 1.2709850895182167e-06 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TF = None || NOTE = 1.3463007268847303e-05 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TF = None || NOTE = 0.0 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 DEBUG  OctoBot Channel      logging_util.py:183      MATRIX : EXCHANGE = binance || EVALUATOR = MoveSignalsStrategyEvaluator || EVALUATOR_TYPE = STRATEGIES || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TF = None || NOTE = 1.2709850895182167e-06 [MATRIX id = d724dc4b-adc3-40f4-a3a1-ef6604a68b70] 
+2025-11-01 12:38:38 INFO   SignalTradingModeProducer logging_util.py:192      [BTC/USDT] new state: NEUTRAL
+2025-11-01 12:38:38 INFO   SignalTradingModeProducer logging_util.py:192      [ETH/BTC] new state: NEUTRAL
+2025-11-01 12:38:38 INFO   SignalTradingModeProducer logging_util.py:192      [ETH/USDT] new state: NEUTRAL
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '4h', 'since': 1761998400000, 'symbol': 'BTC/USDT'} (0 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '4h', 'since': 1761998400000, 'symbol': 'ETH/BTC'} (1 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '4h', 'since': 1761998400000, 'symbol': 'ETH/USDT'} (2 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribed to candle for BTC/USDT, ETH/BTC, ETH/USDT on 4h
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1h', 'since': 1761998400000, 'symbol': 'BTC/USDT'} (3 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1h', 'since': 1761998400000, 'symbol': 'ETH/BTC'} (4 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1h', 'since': 1761998400000, 'symbol': 'ETH/USDT'} (5 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribed to candle for BTC/USDT, ETH/BTC, ETH/USDT on 1h
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '30m', 'since': 1762000200000, 'symbol': 'BTC/USDT'} (6 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '30m', 'since': 1762000200000, 'symbol': 'ETH/BTC'} (7 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '30m', 'since': 1762000200000, 'symbol': 'ETH/USDT'} (8 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribed to candle for BTC/USDT, ETH/BTC, ETH/USDT on 30m
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1m', 'since': 1762000680000, 'symbol': 'BTC/USDT'} (9 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1m', 'since': 1762000680000, 'symbol': 'ETH/BTC'} (10 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribing to candle with {'timeframe': '1m', 'since': 1762000680000, 'symbol': 'ETH/USDT'} (11 total feeds)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      Subscribed to candle for BTC/USDT, ETH/BTC, ETH/USDT on 1m
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      No new feed to subscribe to on kline (inputs: on 1m)
+2025-11-01 12:38:39 DEBUG  WebSocket - binance  logging_util.py:183      No new feed to subscribe to on candle (inputs: on 1m)
+2025-11-01 12:38:44 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance|profitability
+2025-11-01 12:38:44 DEBUG  EventTreeNode        logging_util.py:183      Event triggered for binance
+2025-11-01 12:38:55 WARNING ServerInstance Controller logging_util.py:201      Invalid login attempt from : 192.168.1.127
+2025-11-01 12:39:00 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = BTC || SYMBOL = BTC/USDT || TIME FRAME = 1m || CANDLE = [1762000680, 110120.58, 110120.58, 110113.97, 110113.98, 3.43605]
+2025-11-01 12:39:00 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/USDT || TIME FRAME = 1m || CANDLE = [1762000680, 3878.88, 3878.89, 3878.45, 3878.71, 34.3551]
+2025-11-01 12:39:02 DEBUG  OctoBot Channel      logging_util.py:183      OHLCV : EXCHANGE = binance || CRYPTOCURRENCY = ETH || SYMBOL = ETH/BTC || TIME FRAME = 1m || CANDLE = [1762000680, 0.03522, 0.03522, 0.03522, 0.03522, 0.6632]
+2025-11-01 12:39:03 WARNING ServerInstance Controller logging_util.py:201      Invalid login attempt from : 192.168.1.127
+2025-11-01 12:39:16 WARNING ServerInstance Controller logging_util.py:201      Invalid login attempt from : 192.168.1.127
+2025-11-01 12:39:21 WARNING ServerInstance Controller logging_util.py:201      Invalid login attempt from : 192.168.1.127

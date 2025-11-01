@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  octobot-dev:
+    image: drakkarsoftware/octobot:stable
+    container_name: octobot-dev
+    volumes:
+      - ./user:/octobot/user          # Config & profiles
+      - ./tentacles:/octobot/tentacles # Tentacles (auto-initialized on first run)
+      - ./logs:/octobot/logs          # Logs
+    ports:
+      - "5001:5001"  # Web interface
+    restart: unless-stopped

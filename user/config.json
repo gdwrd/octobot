@@ -1,0 +1,39 @@
+{
+    "accepted_terms": true,
+    "backtesting": {
+        "files": []
+    },
+    "community": {
+        "local_data_identifier": "089ff082b20aa81395b7e5ce0f83ce20d133837d480eb682c4348406864f2d7c",
+        "package_urls": null,
+        "supabase.auth.token": "{\"provider_token\":null,\"provider_refresh_token\":null,\"access_token\":\"eyJhbGciOiJIUzI1NiIsImtpZCI6ImdMVjZTSUhCZ0dwKzlQZWMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL253aHB2cmd1d2NpaGhpenJueW9lLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiI2Y2FhMjRmOS1mZWYzLTQ3ZDEtYmY3YS0xMmVmOTRhMWE3NjIiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzYyMDA0NjM4LCJpYXQiOjE3NjIwMDEwMzgsImVtYWlsIjoiZDA1Y2ZlYUBnbWFpbC5jb20iLCJwaG9uZSI6IiIsImFwcF9tZXRhZGF0YSI6eyJwcm92aWRlciI6Imdvb2dsZSIsInByb3ZpZGVycyI6WyJnb29nbGUiXX0sInVzZXJfbWV0YWRhdGEiOnsiYXZhdGFyX3VybCI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0pVbUFOYU0zaG8yeks1TXhWQWxCN0JDOU5mUTc1OU1ROVpBSGdLTlM5dEVsNUg0S3c9czk2LWMiLCJlbWFpbCI6ImQwNWNmZWFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImZ1bGxfbmFtZSI6ImQwcDMgXyIsImhvc3RpbmdfZW5hYmxlZCI6dHJ1ZSwiaXNfb25ib2FyZGVkIjp0cnVlLCJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJuYW1lIjoiZDBwMyBfIiwicGhvbmVfdmVyaWZpZWQiOmZhbHNlLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlVtQU5hTTNobzJ6SzVNeFZBbEI3QkM5TmZRNzU5TVE5WkFIZ0tOUzl0RWw1SDRLdz1zOTYtYyIsInByb3ZpZGVyX2lkIjoiMTA5NTU3NzU2NDAxMjIyOTI3ODc4Iiwic3ViIjoiMTA5NTU3NzU2NDAxMjIyOTI3ODc4IiwidXNlcl9wcm9maWxlIjp7InVzZXJBbnN3ZXJzIjp7ImNyeXB0by1rbm93bGVkZ2UiOlsiZXhwZXJpbWVudGVkIl0sImhvdy1oZS1mb3VuZC11cyI6WyJnb29nbGUiXSwiaW52ZXN0bWVudC10YXJnZXQiOlsid2VsbC1rbm93biJdLCJyaXNrLWxldmVsIjpbIm1vZGVyYXRlIl0sIndoeS1jcnlwdG8taW52ZXN0bWVudCI6WyJmaW5hbmNpYWwtbGliZXJ0eSJdfSwidXNlckV4Y2hhbmdlcyI6WyI1YjY0MWQ5Ny04MTIxLTRkNGMtYjQzNC04YWNkZjE5OWU4OWIiXX19LCJyb2xlIjoiYXV0aGVudGljYXRlZCIsImFhbCI6ImFhbDEiLCJhbXIiOlt7Im1ldGhvZCI6InBhc3N3b3JkIiwidGltZXN0YW1wIjoxNzYyMDAwNDkxfV0sInNlc3Npb25faWQiOiJjMWIzMzc1YS05NWU4LTQ0YTUtODFlZi1mMWY2NTY1MzRkMWMiLCJpc19hbm9ueW1vdXMiOmZhbHNlfQ.fU6BFVT2C2h45-nbl0DSnC5oCvSHm1QX3ztuqDYN66s\",\"refresh_token\":\"qy56jaoz3ro7\",\"expires_in\":3600,\"expires_at\":1762004638,\"token_type\":\"bearer\",\"user\":{\"id\":\"6caa24f9-fef3-47d1-bf7a-12ef94a1a762\",\"app_metadata\":{\"provider\":\"google\",\"providers\":[\"google\"]},\"user_metadata\":{\"avatar_url\":\"https://lh3.googleusercontent.com/a/ACg8ocJUmANaM3ho2zK5MxVAlB7BC9NfQ759MQ9ZAHgKNS9tEl5H4Kw=s96-c\",\"email\":\"d05cfea@gmail.com\",\"email_verified\":true,\"full_name\":\"d0p3 _\",\"hosting_enabled\":true,\"is_onboarded\":true,\"iss\":\"https://accounts.google.com\",\"name\":\"d0p3 _\",\"phone_verified\":false,\"picture\":\"https://lh3.googleusercontent.com/a/ACg8ocJUmANaM3ho2zK5MxVAlB7BC9NfQ759MQ9ZAHgKNS9tEl5H4Kw=s96-c\",\"provider_id\":\"109557756401222927878\",\"sub\":\"109557756401222927878\",\"user_profile\":{\"userAnswers\":{\"crypto-knowledge\":[\"experimented\"],\"how-he-found-us\":[\"google\"],\"investment-target\":[\"well-known\"],\"risk-level\":[\"moderate\"],\"why-crypto-investment\":[\"financial-liberty\"]},\"userExchanges\":[\"5b641d97-8121-4d4c-b434-8acdf199e89b\"]}},\"aud\":\"authenticated\",\"confirmation_sent_at\":null,\"recovery_sent_at\":null,\"email_change_sent_at\":null,\"new_email\":null,\"new_phone\":null,\"invited_at\":null,\"action_link\":null,\"email\":\"d05cfea@gmail.com\",\"phone\":\"\",\"created_at\":\"2025-10-21T05:24:44.681134Z\",\"confirmed_at\":\"2025-10-21T05:24:44.699430Z\",\"email_confirmed_at\":\"2025-10-21T05:24:44.699430Z\",\"phone_confirmed_at\":null,\"last_sign_in_at\":\"2025-11-01T12:34:51.107914Z\",\"role\":\"authenticated\",\"updated_at\":\"2025-11-01T12:43:58.755687Z\",\"identities\":[{\"id\":\"109557756401222927878\",\"identity_id\":\"cb54374f-a8f2-46e3-b049-8dffd13b7c43\",\"user_id\":\"6caa24f9-fef3-47d1-bf7a-12ef94a1a762\",\"identity_data\":{\"avatar_url\":\"https://lh3.googleusercontent.com/a/ACg8ocJUmANaM3ho2zK5MxVAlB7BC9NfQ759MQ9ZAHgKNS9tEl5H4Kw=s96-c\",\"email\":\"d05cfea@gmail.com\",\"email_verified\":true,\"full_name\":\"d0p3 _\",\"iss\":\"https://accounts.google.com\",\"name\":\"d0p3 _\",\"phone_verified\":false,\"picture\":\"https://lh3.googleusercontent.com/a/ACg8ocJUmANaM3ho2zK5MxVAlB7BC9NfQ759MQ9ZAHgKNS9tEl5H4Kw=s96-c\",\"provider_id\":\"109557756401222927878\",\"sub\":\"109557756401222927878\"},\"provider\":\"google\",\"created_at\":\"2025-10-21T05:24:44.693717Z\",\"last_sign_in_at\":\"2025-10-21T05:24:44.693667Z\",\"updated_at\":\"2025-10-21T05:24:44.693717Z\"}],\"is_anonymous\":false,\"factors\":null}}"
+    },
+    "distribution": "default",
+    "exchanges": {
+        "binance": {
+            "api-key": "your-api-key-here",
+            "api-password": "your-api-password-here",
+            "api-secret": "your-api-secret-here",
+            "enabled": true,
+            "exchange-type": "spot"
+        }
+    },
+    "notification": {
+        "global-info": true,
+        "notification-type": [
+            "web"
+        ],
+        "other": true,
+        "price-alerts": true,
+        "trades": true,
+        "trading-script-alerts": true
+    },
+    "profile": "signal_trading",
+    "services": {
+        "web": {
+            "auto-open-in-web-browser": true,
+            "password": "dd7dbc6dff28e13aaee97a864c0e1c28964c06eb3e175c72698142f5ccc676dc",
+            "require-password": true
+        }
+    }
+}
